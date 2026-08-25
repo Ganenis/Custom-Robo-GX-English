@@ -45,13 +45,16 @@ These are carried over from officially localized English games.
 <!--=========================================================================-->
 These are fan made localizations.
 
-| Part Type | Name               | English           | Note         |
-| --------- | ------------------ | ----------------- | ------------ |
-| Robo      | Crossbone          | Crossbones        |              |
-| Robo      | Garapon            | Junkbot           | See Note #03 |
-| Gun       | Garapon Gun        | Junk Gun          | See Note #03 |
-| Bomb      | Garapon Bomb       | Junk Bomb         | See Note #03 |
-| Pod       | Garapon Pod        | Junk Pod          | See Note #03 |
+| Part Type   | Name               | English           | Note         |
+| ----------- | ------------------ | ----------------- | ------------ |
+| Robo        | Crossbone          | Crossbones        |              |
+| Robo        | Garapon            | Junkbot           | See Note #03 |
+| Gun         | Garapon Gun        | Junk Gun          | See Note #03 |
+| Bomb        | Garapon Bomb       | Junk Bomb         | See Note #03 |
+| Pod         | Garapon Pod        | Junk Pod          | See Note #03 |
+| Action Chip | Energy Protector   | Energy Shield     |              |
+| Action Chip | Light Protector    | Light Shield      |              |
+| Action Chip | Force Protector    | Force Shield      |              |
 
 ### Notes
  - **03:**  
