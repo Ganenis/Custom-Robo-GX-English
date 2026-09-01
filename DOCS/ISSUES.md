@@ -1,4 +1,11 @@
 ﻿
+This document outlines all known issues at the time of the patch version
+release. There may be additional issues discovered in between patched versions
+documented on the GitHub page:
+https://github.com/Ganenis/Custom-Robo-GX-English/issues
+
+
+
 <!--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-->
 ## Compatibility
 <!--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-->
@@ -39,6 +46,28 @@ unmodified game.
 <!----------------------------------------------------------------------------->
 There are currently no known bugs. If you find one, please report it.
 
+<!----------------------------------------------------------------------------->
+### Save Files
+<!----------------------------------------------------------------------------->
+8.00 KB .sav files are often compatible between the patched version and the 
+unmodified version of the game, and between different patch versions, as long
+as the player's name only uses English glyphs. However, compatibility is not
+guaranteed. It is strongly recommended that you back up your .sav file before
+attempting to load the .sav file across different game/patch versions. 
+
+Attempting to load a .sav file in a different version of the game may result in
+a "file corrupted" message. If you shut down your emulator or turn off your
+hardware before pressing "A" on this message, the .sav file should remain in
+tact. However, if you press "A" on this message, your in-game save will be
+erased.
+
+There are no known issues caused by cross version save files beyond the
+initial file corruption check on game start. If you load a .sav file across
+versions, as long as you are able to get to the main menu, your save file
+should work. Please report any discoveries to the contrary.
+
+Cross version compatibility has not been tested whatsover for emulators or
+hardware that use save file formats other than the standard 8.00 KB .sav format.
 
 
 <!--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-->

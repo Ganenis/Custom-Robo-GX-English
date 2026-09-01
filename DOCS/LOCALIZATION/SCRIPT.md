@@ -75,10 +75,10 @@ These are jokes that don't work directly in English.
    the player for living under a rock.
 
  - During a scene in the prison escape, Fukashi interjects when Yusuke requests
-   he return Mayuzumi's robo. He says:
-   そうはいかない
-   (something like "not so fast"), but corrupts it into: 
-   そうはイカの丸焼き
+   he return Mayuzumi's robo. He says:  
+   そうはいかない  
+   (something like "not so fast"), but corrupts it into:  
+   そうはイカの丸焼き  
    which is a nonsensical phrase combining "not so fast" with "squid", a
    phonetical wordplay that does not translate directly into English. This is
    meant to be a mix of semi-dramtic intimidation mixed with silliness. This is

@@ -5,8 +5,8 @@
 |                |                                                             |
 | -------------- | ----------------------------------------------------------- |
 | Author         | Ganenis                                                     |
-| Version        | 1.0.0                                                       |
-| Date           | 2026.08.23                                                  |
+| Version        | 1.0.1                                                       |
+| Date           | 2026.08.31                                                  |
 | GitHub Project | https://github.com/Ganenis/Custom-Robo-GX-English           |
 
 
@@ -79,9 +79,9 @@ Use the below checksums to verify that you have the correct files.
 |        |                                          |
 | ------ | ---------------------------------------- |
 | Size   | 8.00 MB                                  |
-| CRC32  | c32dc47e                                 |
-| MD5    | 665df77a8b4ef423f69b2d4ded2812b2         |
-| SHA-1  | e5bed49ce8fb4ac93c3656db6b4201cdfc388fc8 |
+| CRC32  | 8a05689d                                 |
+| MD5    | 4dcf36f6a7bb413233c4f7c7e5c50071         |
+| SHA-1  | e033251c780dbbd83b15623159b743d2e624d8a0 |
 
 
 
@@ -112,6 +112,9 @@ In-game credits are translated directly. No additions or removals are made.
 Additional details regarding localization changes are available in the 
 DOCS\LOCALIZATION folder.
 
+The translation workflow and AI tools used are documented in the
+DOCS\TRANSLATION.md document.
+
 
 
 <!--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-->
@@ -136,6 +139,9 @@ and reach out.
 #### Known Bugs
    There are currently no known bugs.
 
+#### Save Files 
+   .sav files are often compatible between different patch versions, but
+   compatibility is not guaranteed.
 
 
 <!--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-->

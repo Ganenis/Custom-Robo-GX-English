@@ -26,9 +26,14 @@ Holosseums with "A" and "B" versions are only listed once.
 | Future Stadium       | Future Stadium | Unchanged    |
 | Future Field         | Future Field   | Unchanged    |
 | Practice Stage       | Practice Stage | Unchanged    |
-| Plain Stage          | Plain Stage    | Unchanged    |
+| Plain Stage          | No-Man's-Land  | See Note #01 |
 | Basic Stage          | Basic Stage    | Unchanged    |
 | Pop N Toys           | Toy Room       |              |
 | Magma Blood          | Magma Blood    | Unchanged    |
 | Monster Cave         | Monster Cave   | Unchanged    |
 | Real World           | Real World     | Unchanged    |
+
+### Notes
+ - **01:**  
+   Plain Stage appears in both official English Custom Robo games. It is
+   localized as "No-Man's-Land" in both games. 
